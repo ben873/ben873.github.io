@@ -173,6 +173,8 @@ li {
 
 
 @media screen and (max-width: 900px) and (min-width: 680px){
+	/* The compact menu is hidden from 680px. Match that boundary. */
+	#navbar { display: block; }
 	#title H1 {
 		font-size: 44px;
 	}
@@ -995,7 +997,7 @@ body.interior .dropdown-content a:hover {
     display: none;
   }
   .video-services{
-    background: url("images/video-menu-poster.jpg") center / cover no-repeat;
+    background: url("../images/video-menu-poster.jpg") center / cover no-repeat;
   }
 }
 
